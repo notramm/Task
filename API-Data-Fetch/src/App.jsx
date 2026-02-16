@@ -67,7 +67,7 @@ function App() {
         <div className="recipe-grid">
           {filteredRecipes.length > 0 ? (
             filteredRecipes.map((recipe) => (
-              <div key={recipe.id} className="recipe-card">\
+              <div key={recipe.id} className="recipe-card">
                 <img src={recipe.image} alt={recipe.name} />
                 <h3>{recipe.name}</h3>
                 <p><strong>Cuisine:</strong> {recipe.cuisine}</p>
