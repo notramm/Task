@@ -1,42 +1,41 @@
 body {
   font-family: Arial, sans-serif;
-  background-color: #f4f4f4;
-}
-
-.container {
-  width: 400px;
-  margin: 50px auto;
-  background: #ffffff;
   padding: 20px;
-  border-radius: 6px;
+  max-width: 600px;
+  margin: 0 auto;
 }
 
-.task-input {
+h1 {
+  text-align: center;
+}
+
+.input-section {
   display: flex;
   gap: 10px;
+  margin: 20px 0;
 }
 
-input[type="text"] {
+.input-section input {
   flex: 1;
   padding: 8px;
+  font-size: 16px;
 }
 
-button {
-  padding: 8px 12px;
+.input-section button {
+  border: none;
   cursor: pointer;
 }
 
-ul {
-  list-style: none;
-  padding: 0;
-  margin-top: 20px;
+.task-item {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  border: 1px solid white;
+  margin-bottom: 8px;
 }
 
-li {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 6px 0;
+.task-item span {
+  flex: 1;
 }
 
 .completed {
@@ -44,8 +43,16 @@ li {
   color: gray;
 }
 
-.error {
-  color: red;
-  font-size: 14px;
-  margin-top: 8px;
+.delete-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 4px 12px;
+  cursor: pointer;
+}
+
+.empty {
+  text-align: center;
+  color: gray;
+  margin: 20px;
 }
