@@ -1,0 +1,108 @@
+/* Container */
+.counter-container {
+  min-height: 100vh;
+  background: lightgreen;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.counter-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px black;
+  padding: 2rem;
+  max-width: 500px;
+  width: 100%;
+}
+
+/* Header */
+.counter-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.counter-header h1 {
+  margin: 0;
+  color: gray;
+  font-size: 2rem;
+}
+
+.counter-subtitle {
+  text-align: center;
+  color: lightgray;
+  margin: 0 0 2rem 0;
+}
+
+.counter-display {
+  background: lightcyan;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.counter-label {
+  color: darkgreen;
+  font-weight: 600;
+}
+
+.counter-value {
+  margin: 0;
+  font-size: 4rem;
+  font-weight: bold;
+  color: darkgreen;
+}
+
+/* Buttons */
+.counter-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-increment {
+  background: greenyellow;
+  color: white;
+}
+
+.btn-increment:hover {
+  background: greenyellow;
+  box-shadow: 0 4px 8px gray;
+}
+
+.btn-decrement {
+  background: orange;
+  color: white;
+}
+
+.btn-decrement:hover {
+  background: red;
+  box-shadow: 0 4px 8px brown;
+}
+
+.btn-reset {
+  background: gray;
+  color: white;
+}
+
+.btn-reset:hover {
+  background: #4a5568;
+  box-shadow: 0 4px 8px black;
+}
+
